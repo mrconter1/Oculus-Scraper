@@ -1,4 +1,7 @@
 # Oculus-Scraper
+
+**Status:** a 2018 script that no longer works. The Oculus careers page it scraped is gone (it now returns 404), so this is kept as a record of the 2018 data.
+
 Small script which fetches all jobs from:
 
   "https://www.oculus.com/careers/". 
